@@ -1,0 +1,12 @@
+[2026-04-29 11:28:06 UTC] open_id=b41d198f4116d788226814900a719307 | token=16b81cc9aa8b2a368a8c5d54b1749c0c837a69b03739c8ecf6e189abc9cff83d | platform=4
+[2026-04-29 11:28:07 UTC] open_id= | token= | platform= | uid=15484066119 | status=DENIED
+[2026-04-29 11:28:39 UTC] open_id=b41d198f4116d788226814900a719307 | token=16b81cc9aa8b2a368a8c5d54b1749c0c837a69b03739c8ecf6e189abc9cff83d | platform=4
+[2026-04-29 11:28:39 UTC] open_id= | token= | platform= | uid=15484066119 | status=GRANTED
+[2026-04-29 12:33:43 UTC] open_id=b41d198f4116d788226814900a719307 | token=16b81cc9aa8b2a368a8c5d54b1749c0c837a69b03739c8ecf6e189abc9cff83d | platform=4
+[2026-04-29 12:33:44 UTC] open_id= | token= | platform= | uid=15484066119 | status=GRANTED
+[2026-04-29 12:39:30 UTC] open_id=b41d198f4116d788226814900a719307 | token=16b81cc9aa8b2a368a8c5d54b1749c0c837a69b03739c8ecf6e189abc9cff83d | platform=4
+[2026-04-29 12:39:31 UTC] open_id= | token= | platform= | uid=15484066119 | status=GRANTED
+[2026-04-29 12:40:00 UTC] open_id=b41d198f4116d788226814900a719307 | token=16b81cc9aa8b2a368a8c5d54b1749c0c837a69b03739c8ecf6e189abc9cff83d | platform=4
+[2026-04-29 12:40:01 UTC] open_id= | token= | platform= | uid=15484066119 | status=GRANTED
+[2026-04-29 12:52:26 UTC] open_id=b41d198f4116d788226814900a719307 | token=16b81cc9aa8b2a368a8c5d54b1749c0c837a69b03739c8ecf6e189abc9cff83d | platform=4
+[2026-04-29 12:52:27 UTC] open_id= | token= | platform= | uid=15484066119 | status=GRANTED
